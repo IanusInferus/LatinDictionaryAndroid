@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '8.9.1' }
+android {
+    namespace 'org.latinum.dictionary'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.latinum.dictionary'
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName '1.0'
+    }
+}
